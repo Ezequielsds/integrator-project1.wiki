@@ -1,9 +1,6 @@
-```markdown
-# DIA 1 - Data: 15/05/2026
+DIA 1 - Data: 15/05/2026
 
-# 1. Atividades realizadas
-
-## 1.1 Objetivo do dia
+# 1. Atividades realizadas do dia
 
 O objetivo do primeiro dia foi iniciar a separação, identificação e preparação dos equipamentos físicos (hardware) que seriam utilizados na infraestrutura do projeto **AutoLoc**.
 
@@ -11,7 +8,7 @@ Como se trata de um ambiente montado com equipamentos disponíveis em laboratór
 
 ---
 
-## 1.2 Seleção dos equipamentos
+# 2 Seleção dos equipamentos
 
 Durante o início do projeto, houve dificuldade para localizar equipamentos em condições adequadas de funcionamento.
 
@@ -102,7 +99,7 @@ Esse dispositivo será utilizado posteriormente como Access Point da infraestrut
 
 ---
 
-## 1.3 Identificação física dos equipamentos
+# 3 Identificação física dos equipamentos
 
 Para facilitar a organização e evitar erros durante a montagem da infraestrutura, todos os equipamentos receberam identificação física.
 
@@ -122,13 +119,11 @@ Esse procedimento facilita:
 
 ---
 
-# 2. Inventário inicial da infraestrutura
+# 4 Inventário inicial da infraestrutura
 
 Com base na seleção realizada no primeiro dia, a infraestrutura definida inicialmente foi:
 
----
-
-## 2.1 Equipamentos
+## 4.1 Equipamentos
 
 | Equipamento | Quantidade | Finalidade |
 |---|---|---|
@@ -142,7 +137,7 @@ Com base na seleção realizada no primeiro dia, a infraestrutura definida inici
 
 ---
 
-## 2.2 Estrutura lógica planejada
+## 5 Estrutura lógica planejada
 
 ### Linux Firewall
 
@@ -170,7 +165,7 @@ Com base na seleção realizada no primeiro dia, a infraestrutura definida inici
 
 ---
 
-# 3. Conclusão do Dia 1
+# 6 Conclusão do Dia 1
 
 O primeiro dia foi dedicado majoritariamente à preparação da infraestrutura física.
 
@@ -185,4 +180,3 @@ Apesar das dificuldades com equipamentos indisponíveis ou defeituosos, foi poss
 - definir inventário inicial da infraestrutura.
 
 Embora poucas configurações técnicas tenham sido executadas, esta etapa foi essencial para garantir a continuidade do projeto nos próximos dias.
-```
