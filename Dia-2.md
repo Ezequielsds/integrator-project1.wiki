@@ -2,7 +2,7 @@
 
 # 7. Atividades realizadas
 
-## 6.1 Objetivo do dia
+## 7.1 Objetivo do dia
 
 O segundo dia do projeto foi dedicado à continuidade da preparação da infraestrutura, incluindo:
 
@@ -14,7 +14,7 @@ O segundo dia do projeto foi dedicado à continuidade da preparação da infraes
 
 ---
 
-## 4.2 Organização inicial dos equipamentos
+## 8 Organização inicial dos equipamentos
 
 O dia foi iniciado com a reorganização e separação dos equipamentos necessários para continuidade do projeto.
 
@@ -22,7 +22,7 @@ Os dispositivos foram preparados conforme a função de cada equipamento dentro 
 
 ---
 
-## 4.3 Preparação dos notebooks de desenvolvimento
+## 9 Preparação dos notebooks de desenvolvimento
 
 Os dois notebooks destinados ao ambiente cliente/demonstração receberam preparação completa com os softwares necessários para execução e testes do ambiente de desenvolvimento.
 
@@ -48,7 +48,7 @@ Após a substituição, a instalação foi concluída com sucesso em ambos os no
 
 ---
 
-## 4.4 Recriação da mídia de instalação do Windows Server
+## 10 Recriação da mídia de instalação do Windows Server
 
 A mídia de instalação preparada anteriormente apresentou falha durante o processo de utilização.
 
@@ -66,7 +66,7 @@ A nova mídia foi criada com sucesso, deixando o ambiente pronto para instalaç�
 
 ---
 
-## 4.5 Correção do servidor Linux Firewall
+## 11 Correção do servidor Linux Firewall
 
 Durante os testes no servidor Linux Firewall, foi identificado um problema relacionado ao serviço **DNSMasq**, comprometendo a continuidade da configuração.
 
@@ -105,7 +105,7 @@ Após a reconfiguração, o servidor foi configurado com sucesso como gateway pr
 
 ---
 
-## 4.6 Reestruturação do servidor Linux de aplicação
+## 12 Reestruturação do servidor Linux de aplicação
 
 Durante a validação do servidor Linux destinado à aplicação (**Tomcat + MySQL**), foi identificado que algumas ferramentas haviam sido instaladas em versões incorretas.
 
@@ -128,7 +128,7 @@ Entretanto, esse processo não foi concluído neste dia.
 
 ---
 
-## 4.7 Windows Server
+## 13 Windows Server
 
 Embora a mídia de instalação tenha sido preparada com sucesso, o Windows Server ainda não foi instalado neste segundo dia.
 
@@ -139,7 +139,7 @@ Embora a mídia de instalação tenha sido preparada com sucesso, o Windows Serv
 
 ---
 
-## 4.8 Pendências ao final do dia
+## 14 Pendências ao final do dia
 
 Ao término do segundo dia, permaneceram pendentes:
 
@@ -151,7 +151,7 @@ Ao término do segundo dia, permaneceram pendentes:
 
 ---
 
-# 5. Conclusão do Dia 2
+# 15 Conclusão do Dia 2
 
 O segundo dia foi marcado principalmente pela estabilização da infraestrutura de rede e preparação dos ambientes cliente.
 
