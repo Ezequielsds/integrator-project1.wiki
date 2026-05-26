@@ -136,8 +136,7 @@ Com base na seleção realizada no primeiro dia, a infraestrutura definida inici
 | Cabos de rede | 6 | Conectividade física |
 
 ---
-
-## 5 Estrutura lógica planejada
+# 5 Estrutura lógica planejada
 
 ### Linux Firewall
 
