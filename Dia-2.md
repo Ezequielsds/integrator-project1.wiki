@@ -1,8 +1,8 @@
 # DIA 2 - Data: 18/05/2026
 
-# 4. Atividades realizadas
+# 7. Atividades realizadas
 
-## 4.1 Objetivo do dia
+## 6.1 Objetivo do dia
 
 O segundo dia do projeto foi dedicado à continuidade da preparação da infraestrutura, incluindo:
 
